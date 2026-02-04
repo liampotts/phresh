@@ -8,3 +8,8 @@ databases[postgresql]>=0.5.0
 SQLAlchemy>=1.4.0
 alembic>=1.7.0
 psycopg2-binary>=2.9.0
+# dev
+pytest>=7.0.0
+pytest-asyncio>=0.16.0
+httpx>=0.23.0
+asgi-lifespan>=1.0.1
